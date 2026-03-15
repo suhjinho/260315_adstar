@@ -34,11 +34,12 @@
 #include "afl_cli.h"
 #include "cli_cmd.h"
 #include "version.h"
+#include "WndRFConfig.h"
 
 /****************************************************************************
  * Pre-processor Definitions
  ****************************************************************************/
-//#define EMC_TEST_MODE														/* EMC Test¸¦ À§ÇÑ ¹«ÇÑ ¹Ýº¹ ¸ðµå.	*/
+//#define EMC_TEST_MODE														/* EMC Testï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½Ýºï¿½ ï¿½ï¿½ï¿½.	*/
 #define MAX_PARAM_TYPE	16
 #define MAX_PARAM		20
 
@@ -304,7 +305,7 @@ typedef enum
     
 } eState_Indexr;
 
-//º¸·ù
+//ï¿½ï¿½ï¿½ï¿½
 #define EV_W3								0xD
 
 #ifdef D4_DEBUG_LEVEL

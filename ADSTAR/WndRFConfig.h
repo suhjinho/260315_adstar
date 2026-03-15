@@ -14,7 +14,7 @@
 #ifndef _WND_RF_CONFIG_H_
 #define _WND_RF_CONFIG_H_
 
-#include "common.h"
+/* included via common.h */
 
 /*==========================================================================
  * RF Config Parameter Definitions
