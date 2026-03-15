@@ -149,7 +149,7 @@ static SURFACE* CreateRFParamLineSurface(SURFACE* pLabel, int nValue)
     SURFACE* pOld = get_draw_target();
 
     set_draw_target(pLine);
-    draw_rectfill(0, 0, RF_PARAM_TOTAL_W, RF_PARAM_LINE_H, MAKE_RGB888(245, 245, 244));
+    draw_rectfill(0, 0, RF_PARAM_TOTAL_W, RF_PARAM_LINE_H, MAKE_RGB888(231, 234, 242));
     if(pLabel) draw_surface(pLabel, 0, 0);
     if(pVal)   { draw_surface(pVal, RF_PARAM_LABEL_W + 4, 0); release_surface(pVal); }
     set_draw_target(pOld);
