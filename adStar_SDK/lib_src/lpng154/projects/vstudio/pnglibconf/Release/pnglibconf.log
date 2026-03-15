@@ -1,0 +1,19 @@
+﻿빌드 시작: 2012-10-23 오후 3:11:05
+     1>3 노드의 "E:\work\soc\eagle\sdk\lib_src\lpng154\projects\vstudio\pnglibconf\pnglibconf.vcxproj" 프로젝트(build 대상)입니다.
+     1>PrepareForBuild:
+         "E:\work\soc\eagle\sdk\lib_src\lpng154\projects\vstudio\Release\" 디렉터리를 만들고 있습니다.
+       InitializeBuildStatus:
+         "AlwaysCreate"이(가) 지정되었기 때문에 "Release\pnglibconf.unsuccessfulbuild"을(를) 만들고 있습니다.
+       FinalizeBuildStatus:
+         "Release\pnglibconf.unsuccessfulbuild" 파일을 삭제하고 있습니다.
+         "Release\pnglibconf.lastbuildstate"에 연결(touching)하고 있습니다.
+       CustomBuildStep:
+         Description: Generating pnglibconf.h
+         copy ..\..\..\scripts\pnglibconf.h.prebuilt ..\..\..\pnglibconf.h
+         :VCEnd
+                 1개 파일이 복사되었습니다.
+     1>"E:\work\soc\eagle\sdk\lib_src\lpng154\projects\vstudio\pnglibconf\pnglibconf.vcxproj" 프로젝트를 빌드했습니다(build 대상).
+
+빌드했습니다.
+
+경과 시간: 00:00:00.87

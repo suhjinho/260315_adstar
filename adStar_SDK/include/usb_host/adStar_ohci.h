@@ -1,0 +1,53 @@
+/*****************************************************************************
+*
+* Copyright (C) 2014      Advanced Digital Chips, Inc. All Rights Reserved.
+*						http://www.adc.co.kr
+*
+* THIS SOFTWARE IS PROVIDED BY ADCHIPS "AS IS" AND ANY EXPRESS OR IMPLIED
+* WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+* MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT ARE
+* EXPRESSLY AND SPECIFICALLY DISCLAIMED. IN NO EVENT SHALL ADCHIPS BE LIABLE FOR
+* ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+* DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+* OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+* HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
+* STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+* ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+* POSSIBILITY OF SUCH DAMAGE
+*
+*****************************************************************************/
+
+#ifndef __EAGLE_OHCI_H__
+#define __EAGLE_OHCI_H__
+
+#define USBSEL        0x0008 // 1 --> host, 0 --> device
+//0x80023c34 USB Host select
+/*
+ * USB Host Controller
+ */
+#define adStar_USB_OFFSET       0xA0000000
+#define HCREVISION              (adStar_USB_OFFSET+0x00)
+#define HCCONTROL               (adStar_USB_OFFSET+0x04)
+#define HCCOMMANDSTATUS         (adStar_USB_OFFSET+0x08)
+#define HCINTERRUPTSTATUS       (adStar_USB_OFFSET+0x0C)
+#define HCINTERRUPTENABLE       (adStar_USB_OFFSET+0x10)
+#define HCINTERRUPTDISABLE      (adStar_USB_OFFSET+0x14)
+#define HCHCCA                  (adStar_USB_OFFSET+0x18)
+#define HCPERIODCURRENTED       (adStar_USB_OFFSET+0x1C)
+#define HCCONTROLHEADED         (adStar_USB_OFFSET+0x20)
+#define HCCONTROLCURRENTED      (adStar_USB_OFFSET+0x24)
+#define HCBULKHEADED            (adStar_USB_OFFSET+0x28)
+#define HCBULKCURRENTED         (adStar_USB_OFFSET+0x2C)
+#define HCDONEHEAD              (adStar_USB_OFFSET+0x30)
+#define HCFMINTERVAL            (adStar_USB_OFFSET+0x34)
+#define HCFMREMAINING           (adStar_USB_OFFSET+0x38)
+#define HCFMNUMBER              (adStar_USB_OFFSET+0x3C)
+#define HCPERIODICSTART         (adStar_USB_OFFSET+0x40)
+#define HCLSTHRESHOLD           (adStar_USB_OFFSET+0x44)
+#define HCRHDESCRIPTORA         (adStar_USB_OFFSET+0x48)
+#define HCRHDESCRIPTORB         (adStar_USB_OFFSET+0x4C)
+#define HCRHSTATUS              (adStar_USB_OFFSET+0x50)
+#define HCRHPORTSTATUS0         (adStar_USB_OFFSET+0x54)
+#define HCRHPORTSTATUS1         (adStar_USB_OFFSET+0x58)
+
+#endif // __EAGLE_OHCI_H__

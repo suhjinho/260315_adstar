@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<EISCStudioProject version="3.00">
+    <Compile BUILDTYPE="executable" CC="ae32000-elf-gcc" AS="ae32000-elf-as" LD="ae32000-elf-ld" AR="ae32000-elf-ar" OBJDUMP="ae32000-elf-objdump" OBJCOPY="ae32000-elf-objcopy" CFLAGS="-fno-strength-reduce" LDFLAGS="-Wall -nostartfiles -lgcc -lc -lm" ASFLAGS="" ARFLAGS="-rcv" DISFLAGS="-dzShxl" OUTPUTDIR="output/" OBJDIR="obj/" DebugInfo="1" Wall="1" OPTLEVEL="2" OUTPUTFILE="EGL_Slider.elf" />
+    <Directory>
+        <INCDIR Name="../../../include" />
+    </Directory>
+    <Files>
+        <Source Name="../../../startup/adStarInit.c" />
+        <Source Name="../../../startup/startup_adstar.s" />
+        <Source Name="../../../startup/stk_board.c" />
+        <Source Name="main.c" />
+        <Source Name="../../../etc_driver/AK4183.c" />
+        <Source Name="slider.c" />
+        <Header Name="../../../include/egl/egl_window.h" />
+        <Header Name="../../../include/egl/object/egl_slider.h" />
+        <LinkScript Name="../../../startup/adstar_ram.ld" />
+        <Library Name="../../../lib/libadStar.a" />
+        <Library Name="../../../lib/libjpeg.a" />
+        <Library Name="../../../lib/libpng.a" />
+        <Library Name="../../../lib/libz.a" />
+        <LastOpenFile Name="main.c" Line="38" />
+    </Files>
+    <Event cmd="" desc="" enable="true" />
+    <Debug>
+        <Argument Name="" />
+        <UseGlobalOption Name="true" />
+    </Debug>
+</EISCStudioProject>

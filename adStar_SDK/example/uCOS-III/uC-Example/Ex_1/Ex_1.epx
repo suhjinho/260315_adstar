@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<EISCStudioProject version="3.00">
+    <Compile BUILDTYPE="executable" CC="ae32000-elf-gcc" AS="ae32000-elf-as" LD="ae32000-elf-ld" AR="ae32000-elf-ar" OBJDUMP="ae32000-elf-objdump" OBJCOPY="ae32000-elf-objcopy" CFLAGS="-fno-strength-reduce" LDFLAGS="-Wall -nostartfiles -lgcc -lc -lm" ASFLAGS="" ARFLAGS="-rcv" DISFLAGS="-dzShxl" OUTPUTDIR="output/" OBJDIR="obj/" DebugInfo="1" Wall="1" OPTLEVEL="2" OUTPUTFILE="Ex_1.elf" />
+    <Directory>
+        <INCDIR Name="./" />
+        <INCDIR Name="../../../../include" />
+        <INCDIR Name="../../uCOS-III/Source" />
+        <INCDIR Name="../../uCOS-III/Ports/AE32000/gcc" />
+        <INCDIR Name="../../uC-CPU" />
+        <INCDIR Name="../../uC-CPU/AE32000/gcc" />
+        <INCDIR Name="../../uC-LIB" />
+    </Directory>
+    <Files>
+        <Source Name="main.c" />
+        <Source Name="../../../../startup/adStarInit.c" />
+        <Source Name="../../../../startup/startup_adstar.s" />
+        <Source Name="../../../../startup/stk_board.c" />
+        <Source Name="../BSP/bsp.c" />
+        <Source Name="../../uCOS-III/Source/os_cfg_app.c" />
+        <Source Name="../../uCOS-III/Source/os_core.c" />
+        <Source Name="../../uCOS-III/Source/os_dbg.c" />
+        <Source Name="../../uCOS-III/Source/os_flag.c" />
+        <Source Name="../../uCOS-III/Source/os_int.c" />
+        <Source Name="../../uCOS-III/Source/os_mem.c" />
+        <Source Name="../../uCOS-III/Source/os_msg.c" />
+        <Source Name="../../uCOS-III/Source/os_mutex.c" />
+        <Source Name="../../uCOS-III/Source/os_pend_multi.c" />
+        <Source Name="../../uCOS-III/Source/os_prio.c" />
+        <Source Name="../../uCOS-III/Source/os_q.c" />
+        <Source Name="../../uCOS-III/Source/os_sem.c" />
+        <Source Name="../../uCOS-III/Source/os_stat.c" />
+        <Source Name="../../uCOS-III/Source/os_task.c" />
+        <Source Name="../../uCOS-III/Source/os_tick.c" />
+        <Source Name="../../uCOS-III/Source/os_time.c" />
+        <Source Name="../../uCOS-III/Source/os_tmr.c" />
+        <Source Name="../../uCOS-III/Source/os_var.c" />
+        <Source Name="../../uCOS-III/Ports/AE32000/gcc/os_cpu_a.S" />
+        <Source Name="../../uCOS-III/Ports/AE32000/gcc/os_cpu_c.c" />
+        <Source Name="../../uC-CPU/cpu_core.c" />
+        <Source Name="../../uC-CPU/AE32000/gcc/cpu_c.c" />
+        <Source Name="../../uC-LIB/lib_ascii.c" />
+        <Source Name="../../uC-LIB/lib_math.c" />
+        <Source Name="../../uC-LIB/lib_mem.c" />
+        <Source Name="../../uC-LIB/lib_str.c" />
+        <Source Name="../../../../etc_driver/bit_font.c" />
+        <Header Name="app_cfg.h" />
+        <Header Name="cpu_cfg.h" />
+        <Header Name="lib_cfg.h" />
+        <Header Name="os_cfg.h" />
+        <Header Name="os_cfg_app.h" />
+        <Header Name="os_type.h" />
+        <Header Name="../BSP/bsp.h" />
+        <Header Name="../../../../include/adstar.h" />
+        <Header Name="../../../../include/lib_config.h" />
+        <Header Name="../../../../include/stk_board.h" />
+        <Header Name="../../../../include/typedef.h" />
+        <Header Name="../../../../include/adstar/adc.h" />
+        <Header Name="../../../../include/adstar/adStarInit.h" />
+        <Header Name="../../../../include/adstar/bitmapfont.h" />
+        <Header Name="../../../../include/adstar/cacheutil.h" />
+        <Header Name="../../../../include/adstar/crtc.h" />
+        <Header Name="../../../../include/adstar/dma.h" />
+        <Header Name="../../../../include/adstar/drawutil.h" />
+        <Header Name="../../../../include/adstar/error.h" />
+        <Header Name="../../../../include/adstar/gpio.h" />
+        <Header Name="../../../../include/adstar/interrupt.h" />
+        <Header Name="../../../../include/adstar/loadbmp.h" />
+        <Header Name="../../../../include/adstar/loadimage.h" />
+        <Header Name="../../../../include/adstar/loadjpg.h" />
+        <Header Name="../../../../include/adstar/loadpng.h" />
+        <Header Name="../../../../include/adstar/loadtga.h" />
+        <Header Name="../../../../include/adstar/nandctrl.h" />
+        <Header Name="../../../../include/adstar/pmu.h" />
+        <Header Name="../../../../include/adstar/sdcard.h" />
+        <Header Name="../../../../include/adstar/serialflash.h" />
+        <Header Name="../../../../include/adstar/soundmixer.h" />
+        <Header Name="../../../../include/adstar/spi.h" />
+        <Header Name="../../../../include/adstar/surface.h" />
+        <Header Name="../../../../include/adstar/timer.h" />
+        <Header Name="../../../../include/adstar/twi.h" />
+        <Header Name="../../../../include/adstar/uart.h" />
+        <Header Name="../../../../include/adstar/unicode_codec.h" />
+        <Header Name="../../../../include/adstar/usb.h" />
+        <Header Name="../../../../include/adstar/util.h" />
+        <Header Name="../../../../include/adstar/watchdogtimer.h" />
+        <Header Name="../../uCOS-III/Ports/AE32000/gcc/os_cpu.h" />
+        <Header Name="../../uCOS-III/Source/os.h" />
+        <Header Name="../../uC-CPU/cpu_core.h" />
+        <Header Name="../../uC-CPU/cpu_def.h" />
+        <Header Name="../../uC-CPU/AE32000/gcc/cpu.h" />
+        <Header Name="../../uC-LIB/lib_ascii.h" />
+        <Header Name="../../uC-LIB/lib_def.h" />
+        <Header Name="../../uC-LIB/lib_math.h" />
+        <Header Name="../../uC-LIB/lib_mem.h" />
+        <Header Name="../../uC-LIB/lib_str.h" />
+        <LinkScript Name="../../../../startup/adstar.ld" />
+        <Library Name="../../../../lib/libadStar.a" />
+        <Library Name="../../../../lib/libjpeg.a" />
+        <Library Name="../../../../lib/libmad.a" />
+        <Library Name="../../../../lib/libpng.a" />
+        <Library Name="../../../../lib/libz.a" />
+        <LastOpenFile Name="../../uC-CPU/AE32000/gcc/cpu.h" Line="78" />
+    </Files>
+    <Event cmd="" desc="" enable="true" />
+    <Debug>
+        <Argument Name="" />
+        <UseGlobalOption Name="true" />
+    </Debug>
+</EISCStudioProject>

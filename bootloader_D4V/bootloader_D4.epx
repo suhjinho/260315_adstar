@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<EISCStudioProject version="3.00">
+    <Compile BUILDTYPE="executable" CC="ae32000-elf-gcc" AS="ae32000-elf-as" LD="ae32000-elf-ld" AR="ae32000-elf-ar" OBJDUMP="ae32000-elf-objdump" OBJCOPY="ae32000-elf-objcopy" CFLAGS="-w" LDFLAGS="-Wall -nostartfiles -lgcc -lc -lm" ASFLAGS="" ARFLAGS="-rcv" DISFLAGS="-dzShxl" OUTPUTDIR="output/" OBJDIR="obj/" DebugInfo="1" Wall="1" OPTLEVEL="2" OUTPUTFILE="bootloader.elf" />
+    <Directory>
+        <INCDIR Name="../adStar_SDK/include" />
+    </Directory>
+    <Files>
+        <Source Name="main.c" />
+        <Source Name="rsp_main.c" />
+        <Source Name="../adstar_SDK/example/usb_mass_storage/mass_stor.c" />
+        <Source Name="../adstar_SDK/lib_src/usb.c" />
+        <Source Name="../adstar_SDK/lib_src/interrupt.c" />
+        <Source Name="../adstar_SDK/lib_src/uart.c" />
+        <Source Name="../adstar_SDK/lib_src/pmu.c" />
+        <Source Name="../adstar_SDK/lib_src/timer.c" />
+        <Source Name="../adstar_SDK/lib_src/timer_delay.c" />
+        <Source Name="../adstar_SDK/lib_src/serialflash.c" />
+        <Source Name="../adstar_SDK/lib_src/cache_util.S" />
+        <Source Name="../adStar_SDK/startup/adStarInit.c" />
+        <Source Name="../adStar_SDK/startup/startup_adstar.s" />
+        <Source Name="../adStar_SDK/startup/stk_board.c" />
+        <Header Name="../adStar_SDK/include/usb_host/adStar_ohci.h" />
+        <Header Name="../adStar_SDK/include/usb_host/adStar_usb_host.h" />
+        <Header Name="../adStar_SDK/include/usb_host/part.h" />
+        <Header Name="../adStar_SDK/include/usb_host/scsi.h" />
+        <Header Name="../adStar_SDK/include/usb_host/usb_defs.h" />
+        <Header Name="../adStar_SDK/include/usb_host/usb_host.h" />
+        <Header Name="../adStar_SDK/include/usb_host/usb_ohci.h" />
+        <Header Name="../adStar_SDK/include/usb_host/usb_storage.h" />
+        <Header Name="../adStar_SDK/include/fatfs/diskio.h" />
+        <Header Name="../adStar_SDK/include/fatfs/ff.h" />
+        <Header Name="../adStar_SDK/include/fatfs/ffconf.h" />
+        <Header Name="../adStar_SDK/include/fatfs/integer.h" />
+        <Header Name="../adStar_SDK/include/adstar/adc.h" />
+        <Header Name="../adStar_SDK/include/adstar/adStarInit.h" />
+        <Header Name="../adStar_SDK/include/adstar/bitmapfont.h" />
+        <Header Name="../adStar_SDK/include/adstar/cacheutil.h" />
+        <Header Name="../adStar_SDK/include/adstar/crtc.h" />
+        <Header Name="../adStar_SDK/include/adstar/dma.h" />
+        <Header Name="../adStar_SDK/include/adstar/error.h" />
+        <Header Name="../adStar_SDK/include/adstar/gpio.h" />
+        <Header Name="../adStar_SDK/include/adstar/interrupt.h" />
+        <Header Name="../adStar_SDK/include/adstar/nandctrl.h" />
+        <Header Name="../adStar_SDK/include/adstar/pmu.h" />
+        <Header Name="../adStar_SDK/include/adstar/sdcard.h" />
+        <Header Name="../adStar_SDK/include/adstar/serialflash.h" />
+        <Header Name="../adStar_SDK/include/adstar/soundmixer.h" />
+        <Header Name="../adStar_SDK/include/adstar/spi.h" />
+        <Header Name="../adStar_SDK/include/adstar/timer.h" />
+        <Header Name="../adStar_SDK/include/adstar/twi.h" />
+        <Header Name="../adStar_SDK/include/adstar/uart.h" />
+        <Header Name="../adStar_SDK/include/adstar/unicode_codec.h" />
+        <Header Name="../adStar_SDK/include/adstar/usb.h" />
+        <Header Name="../adStar_SDK/include/adstar/util.h" />
+        <Header Name="../adStar_SDK/include/adstar/watchdogtimer.h" />
+        <Header Name="../adStar_SDK/include/stk_board.h" />
+        <LinkScript Name="adstar-bootloader.ld" />
+        <NoCompile Name="output/bootloader.elf.dis" />
+        <LastOpenFile Name="../adStar_SDK/startup/stk_board.c" Line="1" />
+    </Files>
+    <Event cmd="" desc="" enable="true" />
+    <Debug>
+        <Argument Name="" />
+        <UseGlobalOption Name="true" />
+    </Debug>
+</EISCStudioProject>

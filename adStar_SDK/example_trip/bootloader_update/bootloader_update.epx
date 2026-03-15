@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<EISCStudioProject version="3.00">
+    <Compile BUILDTYPE="executable" CC="ae32000-elf-gcc" AS="ae32000-elf-as" LD="ae32000-elf-ld" AR="ae32000-elf-ar" OBJDUMP="ae32000-elf-objdump" OBJCOPY="ae32000-elf-objcopy" CFLAGS="-fno-strength-reduce" LDFLAGS="-Wall -nostartfiles -lgcc -lc -lm" ASFLAGS="" ARFLAGS="-rcv" DISFLAGS="-dShxl" OUTPUTDIR="output/" OBJDIR="obj/" DebugInfo="1" Wall="1" OPTLEVEL="0" OUTPUTFILE="bootloader_update.elf" />
+    <Directory>
+        <INCDIR Name="../../include" />
+    </Directory>
+    <Files>
+        <Source Name="../../startup/adStarInit.c" />
+        <Source Name="../../startup/startup_adstar.s" />
+        <Source Name="../../startup/trip_board.c" />
+        <Source Name="main.c" />
+        <Source Name="bootloader_trip_elf_bin.c" />
+        <LinkScript Name="../../startup/adstar_ram.ld" />
+        <Library Name="../../lib/libadStar.a" />
+        <LastOpenFile Name="main.c" Line="1" />
+    </Files>
+    <Event cmd="" desc="" enable="true" />
+    <Debug>
+        <Argument Name="" />
+        <UseGlobalOption Name="true" />
+    </Debug>
+</EISCStudioProject>

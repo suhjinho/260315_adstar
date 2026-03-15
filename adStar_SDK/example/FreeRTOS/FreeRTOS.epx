@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<EISCStudioProject version="3.00">
+    <Compile BUILDTYPE="executable" CC="ae32000-elf-gcc" AS="ae32000-elf-as" LD="ae32000-elf-ld" AR="ae32000-elf-ar" OBJDUMP="ae32000-elf-objdump" OBJCOPY="ae32000-elf-objcopy" CFLAGS="-fno-strength-reduce" LDFLAGS="-Wall -nostartfiles -lgcc -lc -lm" ASFLAGS="" ARFLAGS="-rcv" DISFLAGS="-dzShxl" OUTPUTDIR="output/" OBJDIR="obj/" DebugInfo="1" Wall="1" OPTLEVEL="2" OUTPUTFILE="FreeRTOS.elf" />
+    <Directory>
+        <INCDIR Name="../../include" />
+        <INCDIR Name="FreeRTOS/include" />
+        <INCDIR Name="FreeRTOS/portable/GCC/AE32000" />
+        <INCDIR Name="Demo/include" />
+        <INCDIR Name="." />
+    </Directory>
+    <Files>
+        <Source Name="main.c" />
+        <Source Name="../../startup/adStarInit.c" />
+        <Source Name="../../startup/stk_board.c" />
+        <Source Name="../../startup/startup_adstar.s" />
+        <Source Name="FreeRTOS/list.c" />
+        <Source Name="FreeRTOS/queue.c" />
+        <Source Name="FreeRTOS/tasks.c" />
+        <Source Name="FreeRTOS/portable/GCC/AE32000/port.c" />
+        <Source Name="Demo/Minimal/semtest.c" />
+        <Source Name="FreeRTOS/timers.c" />
+        <Source Name="FreeRTOS/portable/MemMang/heap_3.c" />
+        <Header Name="FreeRTOSConfig.h" />
+        <Header Name="FreeRTOS/include/croutine.h" />
+        <Header Name="FreeRTOS/include/FreeRTOS.h" />
+        <Header Name="FreeRTOS/include/list.h" />
+        <Header Name="FreeRTOS/include/portable.h" />
+        <Header Name="FreeRTOS/include/projdefs.h" />
+        <Header Name="FreeRTOS/include/queue.h" />
+        <Header Name="FreeRTOS/include/semphr.h" />
+        <Header Name="FreeRTOS/include/StackMacros.h" />
+        <Header Name="FreeRTOS/include/task.h" />
+        <Header Name="../../include/stk_board.h" />
+        <LinkScript Name="../../startup/adstar_ram.ld" />
+        <NoCompile Name="output/FreeRTOS.elf.dis" />
+        <Library Name="../../lib/libadStar.a" />
+        <Library Name="../../lib/libjpeg.a" />
+        <Library Name="../../lib/libmad.a" />
+        <Library Name="../../lib/libpng.a" />
+        <Library Name="../../lib/libz.a" />
+        <LastOpenFile Name="main.c" Line="152" />
+    </Files>
+    <Event cmd="" desc="" enable="true" />
+    <Debug>
+        <Argument Name="" />
+        <UseGlobalOption Name="true" />
+    </Debug>
+</EISCStudioProject>

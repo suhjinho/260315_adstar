@@ -1,0 +1,104 @@
+;
+; Windows USB CDC Driver Setup File for adStar (XP/7-32Bit/7-64Bit)
+;
+;	    Copyright (c) 2000 Microsoft Corporation
+;	    Copyright (c) 2006 Recursion Co., Ltd.
+;
+; 2011-03-03 Modified By Software Team ADC inc.
+;
+
+[Version] 
+Signature	= "$Windows NT$"
+Provider	= %COMPANY%
+DriverVer	= 08/24/2009,1.0.1.3
+
+Class		= Ports
+ClassGuid	= {4D36E978-E325-11CE-BFC1-08002BE10318}
+
+[Manufacturer] 
+%MFGNAME%	= Devices,nt,NTamd64
+
+;--------------------------------------------------------------------------
+; Files
+;--------------------------------------------------------------------------
+
+[DestinationDirs]
+DefaultDestDir	= 12
+
+;--------------------------------------------------------------------------
+; Device driver
+;--------------------------------------------------------------------------
+
+;--For 32Bit
+
+[DriverInstall.nt]
+Include	= mdmcpq.inf
+CopyFiles	= DriverInstall.nt.CopyFiles
+AddReg		= DriverInstall.nt.AddReg
+
+[DriverInstall.nt.CopyFiles]
+usbser.sys
+
+[DriverInstall.nt.Services]
+AddService	= usbser, 0x00000002, DriverServiceInst
+
+[DriverInstall.nt.AddReg]
+HKR,,DevLoader,,*ntkern
+HKR,,NTMPDriver,,usbser.sys
+HKR,,EnumPropPages32,,"MsPorts.dll,SerialPortPropPageProvider"
+
+;--For 64Bit
+
+[DriverInstall.NTamd64]
+Include	= mdmcpq.inf
+CopyFiles	= DriverInstall.NTamd64.CopyFiles
+AddReg		= DriverInstall.NTamd64.AddReg
+
+[DriverInstall.NTamd64.CopyFiles]
+usbser.sys
+
+[DriverInstall.NTamd64.Services]
+AddService	= usbser, 0x00000002, DriverServiceInst
+
+[DriverInstall.NTamd64.AddReg]
+HKR,,DevLoader,,*ntkern
+HKR,,NTMPDriver,,usbser.sys
+HKR,,EnumPropPages32,,"MsPorts.dll,SerialPortPropPageProvider"
+
+;--------------------------------------------------------------------------
+; Services
+;--------------------------------------------------------------------------
+
+[DriverServiceInst]
+DisplayName	= %SERVICE%
+ServiceType	= 1
+StartType	= 3
+ErrorControl	= 1
+ServiceBinary	= %12%\usbser.sys
+LoadOrderGroup	= PNP Filter
+
+;--------------------------------------------------------------------------
+; Devices
+;--------------------------------------------------------------------------
+
+;--For 32Bit
+
+[Devices.nt]
+%DESCRIPTION_32%	= DriverInstall,USB\VID_0ADC&PID_0119
+
+;--For 64Bit
+
+[Devices.NTamd64]
+%DESCRIPTION_64%	= DriverInstall,USB\VID_0ADC&PID_0119
+
+;--------------------------------------------------------------------------
+; Strings
+;--------------------------------------------------------------------------
+
+[Strings] 
+COMPANY="Advanced Digital Chips Inc."
+MFGNAME="ADC  Software"
+DESCRIPTION_32="adStar USB to Serial For 32bit"
+DESCRIPTION_64="adStar USB to Serial For 64bit" 
+SERVICE="USB to Serial Driver"
+

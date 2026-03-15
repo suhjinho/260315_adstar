@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<EISCStudioProject version="3.00">
+    <Compile BUILDTYPE="executable" CC="ae32000-elf-gcc" AS="ae32000-elf-as" LD="ae32000-elf-ld" AR="ae32000-elf-ar" OBJDUMP="ae32000-elf-objdump" OBJCOPY="ae32000-elf-objcopy" CFLAGS="-fno-strength-reduce" LDFLAGS="-Wall -nostartfiles -lgcc -lc -lm -Wl,--warn-common " ASFLAGS="" ARFLAGS="-rcv" DISFLAGS="-dzShxl" OUTPUTDIR="output/" OBJDIR="obj/" DebugInfo="1" Wall="1" OPTLEVEL="2" OUTPUTFILE="usb_host_update.elf" />
+    <Directory>
+        <INCDIR Name="../../include" />
+    </Directory>
+    <Files>
+        <Source Name="../../startup/adStarInit.c" />
+        <Source Name="../../startup/startup_adstar.s" />
+        <Source Name="../../startup/stk_board.c" />
+        <Source Name="main.c" />
+        <LinkScript Name="../../startup/adstar_ram.ld" />
+        <Library Name="../../lib/libadStar.a" />
+        <LastOpenFile Name="main.c" Line="8" />
+    </Files>
+    <Event cmd="" desc="" enable="true" />
+    <Debug>
+        <Argument Name="" />
+        <UseGlobalOption Name="true" />
+    </Debug>
+</EISCStudioProject>

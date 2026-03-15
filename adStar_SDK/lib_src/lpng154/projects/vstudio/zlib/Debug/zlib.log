@@ -1,0 +1,36 @@
+﻿빌드 시작: 2012-10-23 오후 3:11:05
+     1>2 노드의 "E:\work\soc\eagle\sdk\lib_src\lpng154\projects\vstudio\zlib\zlib.vcxproj" 프로젝트(build 대상)입니다.
+     1>PrepareForBuild:
+         "E:\work\soc\eagle\sdk\lib_src\lpng154\projects\vstudio\Debug\" 디렉터리를 만들고 있습니다.
+       InitializeBuildStatus:
+         "AlwaysCreate"이(가) 지정되었기 때문에 "Debug\zlib.unsuccessfulbuild"을(를) 만들고 있습니다.
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /Zi /nologo /W0 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _WINDOWS /D _USRDLL /Gm- /EHsc /MD /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo"Debug\\" /Fd"Debug\vc100.pdb" /FR"Debug\\" /Gd /TC /analyze- /errorReport:prompt "..\..\..\..\zlib-1.2.5\adler32.c" "..\..\..\..\zlib-1.2.5\compress.c" "..\..\..\..\zlib-1.2.5\crc32.c" "..\..\..\..\zlib-1.2.5\deflate.c" "..\..\..\..\zlib-1.2.5\infback.c" "..\..\..\..\zlib-1.2.5\inffast.c" "..\..\..\..\zlib-1.2.5\inflate.c" "..\..\..\..\zlib-1.2.5\inftrees.c" "..\..\..\..\zlib-1.2.5\trees.c" "..\..\..\..\zlib-1.2.5\uncompr.c" "..\..\..\..\zlib-1.2.5\zutil.c"
+         adler32.c
+     1>e:\work\soc\eagle\sdk\lib_src\zlib-1.2.5\zconf.h(378): fatal error C1083: 포함 파일을 열 수 없습니다. 'unistd.h': No such file or directory
+         compress.c
+     1>e:\work\soc\eagle\sdk\lib_src\zlib-1.2.5\zconf.h(378): fatal error C1083: 포함 파일을 열 수 없습니다. 'unistd.h': No such file or directory
+         crc32.c
+     1>e:\work\soc\eagle\sdk\lib_src\zlib-1.2.5\zconf.h(378): fatal error C1083: 포함 파일을 열 수 없습니다. 'unistd.h': No such file or directory
+         deflate.c
+     1>e:\work\soc\eagle\sdk\lib_src\zlib-1.2.5\zconf.h(378): fatal error C1083: 포함 파일을 열 수 없습니다. 'unistd.h': No such file or directory
+         infback.c
+     1>e:\work\soc\eagle\sdk\lib_src\zlib-1.2.5\zconf.h(378): fatal error C1083: 포함 파일을 열 수 없습니다. 'unistd.h': No such file or directory
+         inffast.c
+     1>e:\work\soc\eagle\sdk\lib_src\zlib-1.2.5\zconf.h(378): fatal error C1083: 포함 파일을 열 수 없습니다. 'unistd.h': No such file or directory
+         inflate.c
+     1>e:\work\soc\eagle\sdk\lib_src\zlib-1.2.5\zconf.h(378): fatal error C1083: 포함 파일을 열 수 없습니다. 'unistd.h': No such file or directory
+         inftrees.c
+     1>e:\work\soc\eagle\sdk\lib_src\zlib-1.2.5\zconf.h(378): fatal error C1083: 포함 파일을 열 수 없습니다. 'unistd.h': No such file or directory
+         trees.c
+     1>e:\work\soc\eagle\sdk\lib_src\zlib-1.2.5\zconf.h(378): fatal error C1083: 포함 파일을 열 수 없습니다. 'unistd.h': No such file or directory
+         uncompr.c
+     1>e:\work\soc\eagle\sdk\lib_src\zlib-1.2.5\zconf.h(378): fatal error C1083: 포함 파일을 열 수 없습니다. 'unistd.h': No such file or directory
+         zutil.c
+     1>e:\work\soc\eagle\sdk\lib_src\zlib-1.2.5\zconf.h(378): fatal error C1083: 포함 파일을 열 수 없습니다. 'unistd.h': No such file or directory
+         코드를 생성하고 있습니다...
+     1>"E:\work\soc\eagle\sdk\lib_src\lpng154\projects\vstudio\zlib\zlib.vcxproj" 프로젝트를 빌드했습니다(build 대상). - 실패
+
+빌드하지 못했습니다.
+
+경과 시간: 00:00:04.17

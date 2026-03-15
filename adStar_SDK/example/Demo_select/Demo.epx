@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<EISCStudioProject version="3.00">
+    <Compile BUILDTYPE="executable" CC="ae32000-elf-gcc" AS="ae32000-elf-as" LD="ae32000-elf-ld" AR="ae32000-elf-ar" OBJDUMP="ae32000-elf-objdump" OBJCOPY="ae32000-elf-objcopy" CFLAGS="-fno-strength-reduce" LDFLAGS="-Wall -nostartfiles -lgcc -lc -lm" ASFLAGS="" ARFLAGS="-rcv" DISFLAGS="-dzShxl" OUTPUTDIR="output/" OBJDIR="obj/" DebugInfo="1" Wall="1" OPTLEVEL="2" OUTPUTFILE="Demo.elf" />
+    <Directory>
+        <INCDIR Name="../../include" />
+        <INCDIR Name="../../include/egl" />
+    </Directory>
+    <Files>
+        <Source Name="../../startup/adStarInit.c" />
+        <Source Name="main.c" />
+        <Source Name="paint.c" />
+        <Source Name="filebrowser.c" />
+        <Source Name="mp3main.c" />
+        <Source Name="../../etc_driver/AK4183.c" />
+        <Source Name="DS1307.c" />
+        <Source Name="../../etc_driver/misc.c" />
+        <Source Name="SoundRec.c" />
+        <Source Name="../../startup/stk_board.c" />
+        <Source Name="../../startup/startup_adstar.s" />
+        <Source Name="weather.c" />
+        <Source Name="image_view.c" />
+        <Source Name="video_image.c" />
+        <Source Name="car_info.c" />
+        <Source Name="intro.c" />
+        <Source Name="mp3player.c" />
+        <Source Name="passwd.c" />
+        <Source Name="refrigerator.c" />
+        <Source Name="AD1008.c" />
+        <Source Name="AD1008_main.c" />
+        <Header Name="../../include/adStar.h" />
+        <Header Name="../../include/typedef.h" />
+        <Header Name="../../include/adstar/cacheutil.h" />
+        <Header Name="../../include/adstar/crtc.h" />
+        <Header Name="../../include/adstar/dma.h" />
+        <Header Name="../../include/adstar/drawutil.h" />
+        <Header Name="../../include/adstar/gpio.h" />
+        <Header Name="../../include/adstar/interrupt.h" />
+        <Header Name="../../include/adstar/loadbmp.h" />
+        <Header Name="../../include/adstar/loadjpg.h" />
+        <Header Name="../../include/adstar/loadpng.h" />
+        <Header Name="../../include/adstar/loadtga.h" />
+        <Header Name="../../include/adstar/nandctrl.h" />
+        <Header Name="../../include/adstar/pmu.h" />
+        <Header Name="../../include/adstar/sdcard.h" />
+        <Header Name="../../include/adstar/soundmixer.h" />
+        <Header Name="../../include/adstar/surface.h" />
+        <Header Name="../../include/adstar/timer.h" />
+        <Header Name="../../include/adstar/twi.h" />
+        <Header Name="../../include/adstar/uart.h" />
+        <Header Name="../../include/adstar/usb.h" />
+        <Header Name="../../include/etc_driver/misc.h" />
+        <Header Name="../../include/etc_driver/DS1307.h" />
+        <Header Name="main.h" />
+        <Header Name="../../include/stk_board.h" />
+        <Header Name="../../include/egl/surface.h" />
+        <Header Name="AD1008.h" />
+        <LinkScript Name="../../startup/adstar_ram.ld" />
+        <Library Name="../../lib/libadStar.a" />
+        <Library Name="../../lib/libjpeg.a" />
+        <Library Name="../../lib/libmad.a" />
+        <Library Name="../../lib/libpng.a" />
+        <Library Name="../../lib/libz.a" />
+    </Files>
+    <Event cmd="" desc="" enable="true" />
+    <Debug>
+        <Argument Name="" />
+        <UseGlobalOption Name="true" />
+    </Debug>
+</EISCStudioProject>

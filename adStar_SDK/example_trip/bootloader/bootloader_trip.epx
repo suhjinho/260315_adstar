@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<EISCStudioProject version="3.00">
+    <Compile BUILDTYPE="executable" CC="ae32000-elf-gcc" AS="ae32000-elf-as" LD="ae32000-elf-ld" AR="ae32000-elf-ar" OBJDUMP="ae32000-elf-objdump" OBJCOPY="ae32000-elf-objcopy" CFLAGS="-Wall" LDFLAGS="-Wall -nostartfiles -lgcc -lc -lm" ASFLAGS="" ARFLAGS="-rcv" DISFLAGS="-dShxl" OUTPUTDIR="output/" OBJDIR="obj/" DebugInfo="1" Wall="1" OPTLEVEL="2" OUTPUTFILE="bootloader_trip.elf" />
+    <Directory>
+        <INCDIR Name="../../include" />
+    </Directory>
+    <Files>
+        <Source Name="../../startup/adStarInit.c" />
+        <Source Name="../../startup/startup_adstar.s" />
+        <Source Name="main.c" />
+        <Source Name="rsp_main.c" />
+        <Source Name="../../startup/trip_board.c" />
+        <Header Name="../../include/adstar.h" />
+        <Header Name="../../include/typedef.h" />
+        <Header Name="../../include/adstar/cacheutil.h" />
+        <Header Name="../../include/adstar/crtc.h" />
+        <Header Name="../../include/adstar/dma.h" />
+        <Header Name="../../include/adstar/drawutil.h" />
+        <Header Name="../../include/adstar/gpio.h" />
+        <Header Name="../../include/adstar/interrupt.h" />
+        <Header Name="../../include/adstar/loadbmp.h" />
+        <Header Name="../../include/adstar/loadjpg.h" />
+        <Header Name="../../include/adstar/nandctrl.h" />
+        <Header Name="../../include/adstar/paf.h" />
+        <Header Name="../../include/adstar/pmu.h" />
+        <Header Name="../../include/adstar/sdcard.h" />
+        <Header Name="../../include/adstar/soundmixer.h" />
+        <Header Name="../../include/adstar/surface.h" />
+        <Header Name="../../include/adstar/timer.h" />
+        <Header Name="../../include/adstar/twi.h" />
+        <Header Name="../../include/adstar/uart.h" />
+        <Header Name="../../include/adstar/usb.h" />
+        <LinkScript Name="adstar-bootloader.ld" />
+        <NoCompile Name="output/bootloader.elf.dis" />
+        <Library Name="../../lib/libadStar.a" />
+        <LastOpenFile Name="rsp_main.c" Line="392" />
+    </Files>
+    <Event cmd="" desc="" enable="true" />
+    <Debug>
+        <Argument Name="" />
+        <UseGlobalOption Name="true" />
+    </Debug>
+</EISCStudioProject>
